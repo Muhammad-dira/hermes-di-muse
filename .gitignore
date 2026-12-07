@@ -1,0 +1,22 @@
+# Rahasia — jangan pernah masuk repo.
+.env
+*.env
+!.env.example
+config.yaml
+config.yml
+*.pem
+*.key
+
+# Hasil kerja lokal (brief/laporan/log berisi konteks pribadi).
+brief-tugas.md
+laporan.md
+tugas.log
+*.log
+
+# Artefak OS/editor.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~

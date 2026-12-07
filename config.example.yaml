@@ -1,0 +1,31 @@
+# Contoh konfigurasi Hermes — salin yang kamu butuhkan ke ~/.hermes/config.yaml.
+# JANGAN tulis API key di file ini; key hanya lewat environment variable (.env).
+# Semua nilai di bawah ini placeholder/contoh. Lihat README bagian 4 untuk penjelasan.
+#
+# Cara pakai: jalankan `hermes config set model.provider openrouter` dan
+# `hermes config set model.default openrouter:deepseek/deepseek-chat`
+# untuk mengubah nilai tanpa mengedit file ini secara manual.
+
+model:
+  # Provider: "auto" (deteksi dari key yang ada), atau salah satu nama provider:
+  # openrouter, nous, nous-api, anthropic, openai-codex, gemini, zai,
+  # kimi-coding, minimax, huggingface, nvidia, xiaomi, arcee, ollama-cloud,
+  # deepinfra, kilocode, ai-gateway, lmstudio, custom.
+  provider: "auto"
+
+  # Model default (format provider:model). Contoh model gratis di OpenRouter:
+  default: "openrouter:deepseek/deepseek-chat"
+
+  # Base URL default (OpenRouter). Untuk provider custom, ganti dengan
+  # endpoint kamu sendiri, contoh: "https://endpoint-kamu-contoh.com/v1"
+  base_url: "https://openrouter.ai/api/v1"
+
+  # Streaming respons (default: true). Matikan hanya kalau provider custom
+  # kamu punya masalah dengan streaming tool-call.
+  # streaming: true
+
+# Contoh provider custom (hapus tanda # kalau kamu pakai):
+# providers:
+#   endpoint-saya:
+#     base_url: "https://endpoint-kamu-contoh.com/v1"
+#     api_key: "${MODEL_API_KEY}"
